@@ -19,7 +19,7 @@ const App = () => {
       description: 'I’m passionate about badminton and football, combining speed, skill, and teamwork to stay active and competitive',
       image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.9vVLFMq_7sHxKJqDBWHzSwHaEo%3Fpid%3DApi&f=1&ipt=9d41977c01cd411b31a1a6393b1af0e013747ea42a6455cb8c7e002ca70fb5e8&ipo=images',
       features: [
-        'Batminton',
+        'Badminton',
         'Football'
       ]
     },
@@ -38,7 +38,7 @@ const App = () => {
     <div className="app">
       <header>
         <h1>Iyad A.R</h1>
-<p> CS student passionate about full-stack web development, building innovative, user-focused applications</p>
+<p> CS student passionate about full-stack web development, building innovative and user-focused applications</p>
   </header>
       <div className="cards-container">
         {cards.map((card, index) => (

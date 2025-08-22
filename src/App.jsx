@@ -6,45 +6,42 @@ import Card from './Components/Card';
 const App = () => {
   const cards = [
     {
-      title: 'Gaming',
-      description: 'I’m into competitive multiplayer gaming and open-world exploration mixing intense battles with the freedom to roam and discover',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.ELDxiJYCJPodCP1qoO2qVgHaEo%3Fpid%3DApi&f=1&ipt=a557a6b2cbc9dc617bb376ea00611b03f0fe2cb2e2614781f9b04284e114d541&ipo=images/',
-      features: [
-        'Competitive multiplayer',
-        'Open world exploration'
-      ]
+      title: 'Novels',
+      description: 'I love reading novels that transport me to different worlds, spark imagination and offer new perspectives on life and people.',
+      image: 'https://imgs.search.brave.com/gMJem43XY-GdX7lHfXriO3JRrNhtuWCv56cPjh59R_4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMucGV4ZWxzLmNv/bS9waG90b3MvMzg2/MDQ4MS9wZXhlbHMt/cGhvdG8tMzg2MDQ4/MS5qcGVnP2F1dG89/Y29tcHJlc3MmY3M9/dGlueXNyZ2ImZHBy/PTEmdz01MDA',
+      features: ['Fiction', 'Storytelling'],
     },
     {
       title: 'Sports',
-      description: 'I’m passionate about badminton and football, combining speed, skill, and teamwork to stay active and competitive',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.9vVLFMq_7sHxKJqDBWHzSwHaEo%3Fpid%3DApi&f=1&ipt=9d41977c01cd411b31a1a6393b1af0e013747ea42a6455cb8c7e002ca70fb5e8&ipo=images',
-      features: [
-        'Badminton',
-        'Football'
-      ]
+      description: 'I enjoy staying active through sports like football and tennis, which help me build teamwork, discipline and resilience.',
+      image: 'https://imgs.search.brave.com/n93WPmH6wdDafKuUC2N0iSGUeQxO2_8r2YcVtQx1X5I/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzAyLzc4LzQyLzc2/LzM2MF9GXzI3ODQy/NzY4M196ZVM5aWhQ/QU82MVFoSHFkVTFm/T2FQazJVQ2xmZ1Bj/Vy5qcGc',
+      features: ['Football', 'Tennis'],
     },
     {
       title: 'Coding',
-      description: 'I enjoy coding through problem-solving and creative projects—blending logic and imagination to build and explore new ideas',
-      image: 'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.wuFh3Adc06v2mrktgwDw3gHaE5%3Fpid%3DApi&f=1&ipt=fa9c7ad6b2cfb4dd33526e91a43aa3bdf0c6cc1122b84545a805533d3129c435&ipo=images',
-      features: [
-        'Problem solving',
-        'Creative coding'
-      ]
-    }
+      description: 'I love trying new tech and creative coding projects, exploring new languages and frameworks, building things that challenge my curiosity and skills.',
+      image: 'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=80',
+      features: ['Experimentation', 'Curiosity'],
+    },
   ];
 
   return (
     <div className="app">
       <header>
         <h1>Iyad A.R</h1>
-<p> CS student passionate about full-stack web development, building innovative and user-focused applications</p>
-  </header>
-      <div className="cards-container">
-        {cards.map((card, index) => (
-          <Card key={index} {...card} />
-        ))}
-      </div>
+        <p className="subtitle">Full-Stack Web Developer</p>
+        <p className="summary">
+          Passionate about building innovative, user-focused applications.<br />
+          Skilled in React, Node.js and modern web technologies.
+        </p>
+      </header>
+      <main>
+        <div className="cards-container">
+          {cards.map((card, index) => (
+            <Card key={index} {...card} />
+          ))}
+        </div>
+      </main>
     </div>
   );
 };
